@@ -28,7 +28,6 @@
     "gif-encoder-2": "^1.0.5",
     "gradient-string": "^2.0.2",
     "graphql-query-to-json": "^2.0.1",
-    "tahakhan-fca": "5.0.6",
     "lodash": "^4.17.21",
     "moment": "^2.29.4",
     "moment-timezone": "^0.5.34",
@@ -46,6 +45,7 @@
     "sequelize": "^6.19.0",
     "socket.io": "^4.5.1",
     "sqlite3": "^5.0.2"
+    "taha-fca": "0.2.8",
   },
   "scripts": {
     "start": "set NODE_ENV=&& node index.js",
